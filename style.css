@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html, body{
+    height: 100%;
+}
+
+body {
+    background-image: url(Кавказ.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 50px;
+    background-attachment: fixed;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.article, a {
+    background-color: #232716;
+    border-color:rgb(31, 3, 190);
+    border-radius: 10px;
+    border-style: solid;
+    margin: 10px;
+    padding: 2px;
+    color: rgb(255, 238, 0);
+    font-family: Brush Script MT, Brush Script Std, cursive;
+    font-size: 12px;
+    font-style: oblique;
+    
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #ffe032;
+    min-height: 100vh;
+}
+
+header {   
+    margin: 10px;
+    background-color: rgb(117, 143, 143);
+    border-radius: 10px;
+    border: 2px solid rgb(56, 3, 3);
+    padding: 10px;
+    text-align: center;
+}
+    
+p {
+    color: rgb(252, 252, 252);
+    text-align: center;
+}
+
+h1 {
+    color: #f0e003;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: rgb(248, 1, 1);
+}
+
+h3 {
+    color: rgb(248, 1, 1);
+}
+
+.carousel-item {
+    width: 600px;  
+    height: 600px; 
+    object-fit: contain;
+    min-height: 100vh;
+}
+
+button {
+    margin: 10px;
+    background-color: rgb(247, 5, 5);
+    color: #65ee0a;
+    border-radius: 15px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+.block4{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    flex-direction: row;
+   
+}   
+
+
+
+
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+.nav-link {
+    color: rgb(18, 2, 88);
+}
+
+.text{
+    display: flex;
+    justify-content: center;    
+}
+
+.footer {
+    color: #65ee0a;   
+}
